@@ -1,0 +1,59 @@
+.overall-sentiment__header {
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.overall-sentiment__targets {
+  font-size: 12px;
+  color: #4b5563;
+  margin-bottom: 8px;
+}
+
+.overall-sentiment__bar {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 6px;
+}
+
+.overall-sentiment__segment {
+  flex: 1;
+  height: 10px;
+  border-radius: 4px;
+  background: #d1d5db;
+  transition: background 0.2s ease-in-out;
+}
+
+.overall-sentiment__segment--positive {
+  background: #22c55e;
+}
+
+.overall-sentiment__segment--negative {
+  background: #ef4444;
+}
+
+.overall-sentiment__segment--neutral {
+  background: #facc15;
+}
+
+.overall-sentiment__segment--empty {
+  background: #e5e7eb;
+}
+
+.overall-sentiment__label {
+  font-weight: 500;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.overall-sentiment__samples {
+  list-style: disc;
+  padding-left: 18px;
+  color: #6b7280;
+  font-size: 11px;
+  margin: 0;
+}
+
+.overall-sentiment__samples li + li {
+  margin-top: 4px;
+}
